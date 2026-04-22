@@ -1,0 +1,14 @@
+{
+    "optimal": {
+        "karger": 0.014,
+        "karger_stein": 0.002
+    },
+    "worst": {
+        "karger": 0.017,
+        "karger_stein": 0.317
+    },
+    "medium": {
+        "karger": 0.0,
+        "karger_stein": 0.952
+    }
+}

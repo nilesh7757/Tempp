@@ -1,0 +1,209 @@
+{
+  "main": {
+    "id": "d29628664265f153",
+    "type": "split",
+    "children": [
+      {
+        "id": "529186f765a862eb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e73fe819b443b27e",
+            "type": "leaf",
+            "state": {
+              "type": "video",
+              "state": {
+                "file": "media/videos/manim_v6.1/480p15/UltimateMinCutCompendium.mp4"
+              },
+              "icon": "lucide-file",
+              "title": "UltimateMinCutCompendium"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "4c647f7a2959fb30",
+    "type": "split",
+    "children": [
+      {
+        "id": "6d81e8aefdac1d96",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b27f33acc205dcae",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "993bb150f47c6f6a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "58da83d5c2582c38",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "d4db987977706871",
+    "type": "split",
+    "children": [
+      {
+        "id": "b98077e7227fa707",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "69fa464a925f972d",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "d0c386d64c653b2f",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "413ebdc25312ed6c",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "194b90f3188bf122",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "5ff2db0232909a02",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "e73fe819b443b27e",
+  "lastOpenFiles": [
+    "media/videos/manim_v8.0/1080p60/MinCutV8.mp4",
+    "media/videos/manim_v8.0/1080p60/partial_movie_files/MinCutV8/partial_movie_file_list.txt",
+    "media/videos/manim_v8.0/1080p60/partial_movie_files/MinCutV8/2393158320_1797655766_1092302380.mp4",
+    "media/videos/manim_v8.0/1080p60/partial_movie_files/MinCutV8/2393158320_3721028287_1011964889.mp4",
+    "media/texts/8fd4d28898afbb20_.svg",
+    "media/texts/8fd4d28898afbb20.svg",
+    "media/videos/manim_v8.0/1080p60/partial_movie_files/MinCutV8/2393158320_1797655766_2214954290.mp4",
+    "media/videos/manim_v8.0/1080p60/partial_movie_files/MinCutV8/2393158320_2442385500_3687304078.mp4",
+    "media/videos/manim_v8.0/1080p60/partial_movie_files/MinCutV8/2393158320_2203003831_223132457.mp4",
+    "media/texts/346696fe2793efd2_.svg",
+    "media/texts/346696fe2793efd2.svg",
+    "media/texts/2fe442a1791ef06b_.svg",
+    "media/texts/2fe442a1791ef06b.svg",
+    "media/texts/f4ea988c9172a286_.svg",
+    "media/texts/f4ea988c9172a286.svg",
+    "media/texts/26cc9643989bf694_.svg",
+    "media/texts/f29f8fcf0e3275d5_.svg",
+    "media/videos/manim_v8.0/1080p60/partial_movie_files/MinCutV8/2393158320_3136751247_554207670.mp4",
+    "media/videos/manim_v8.0/1080p60/partial_movie_files/MinCutV8/2393158320_2629323269_2061665572.mp4",
+    "media/videos/manim_v8.0/1080p60/partial_movie_files/MinCutV8/2393158320_2325441925_3617625022.mp4",
+    "media/videos/manim_v8.0/1080p60/partial_movie_files/MinCutV8/2393158320_1038707267_3229708736.mp4",
+    "plans/min-cut-v6.0-multi-algo.md",
+    "plans/min-cut-v4.0-storyboard.md",
+    "plans/Min-Cut-Plan-1.0.md",
+    "plans/min-cut-animation.md"
+  ]
+}
